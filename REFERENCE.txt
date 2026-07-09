@@ -1,0 +1,239 @@
+═══════════════════════════════════════════════════════════════════════════════
+    DAILY SOP QUICK REFERENCE - Jesse Qin's Side Project Management System
+═══════════════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ WEEKLY SCHEDULE AT A GLANCE                                                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  📅 MON  → 产品开发日 - ClipMarts development        (2h)                   │
+│  📅 TUE  → 内容创作日 - Script + community            (2h)                   │
+│  📅 WED  → 产品开发日 - Solo Unicorn Platform         (2h)                   │
+│  📅 THU  → 视频制作日 - Record + publish              (2h)                   │
+│  📅 FRI  → 社群 + 回顾 - Community + weekly review     (2h)                   │
+│  📅 SAT  → 灵活安排 - Overflow work or experiments     (2-4h)               │
+│  📅 SUN  → 休息+灵感 - Light work + inspiration       (1-2h)               │
+│                                                                             │
+│  Total: 14-16 hours/week (2-4 hours/day across inconsistent schedule)      │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 5 COMMANDS YOU NEED                                                         │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  1️⃣  plan      → See today's focus + time blocks + streak                 │
+│     Usage: ./daily_sop.py plan                                             │
+│     When: Every morning (30 seconds)                                       │
+│                                                                             │
+│  2️⃣  done      → Mark task complete                                       │
+│     Usage: ./daily_sop.py done 0                                           │
+│     Usage: ./daily_sop.py done --task "ClipMarts"                          │
+│     When: After finishing each task (10 seconds)                           │
+│                                                                             │
+│  3️⃣  review    → See weekly summary                                       │
+│     Usage: ./daily_sop.py review                                           │
+│     When: Every Friday morning (30 seconds)                                │
+│                                                                             │
+│  4️⃣  streak    → Check consistency streak                                 │
+│     Usage: ./daily_sop.py streak                                           │
+│     When: When you need motivation                                         │
+│                                                                             │
+│  5️⃣  init      → Initialize or reset                                     │
+│     Usage: ./daily_sop.py init                                             │
+│     Usage: ./daily_sop.py init --clear (⚠️ DANGER)                        │
+│     When: First setup or if something broke                                │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ YOUR DAILY RITUAL (Total: 5 minutes per day)                                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  🌅 MORNING (30 seconds)                                                    │
+│     ./daily_sop.py plan                                                     │
+│     → See today's theme and tasks                                           │
+│     → Pick the first task                                                   │
+│                                                                             │
+│  💼 DURING DAY (2-4 hours)                                                  │
+│     [Work on today's focus area]                                            │
+│     [Complete one task at a time]                                           │
+│     [Remember: 1 Linear issue minimum]                                      │
+│                                                                             │
+│  ✅ AFTER EACH TASK (10 seconds)                                            │
+│     ./daily_sop.py done 0                                                   │
+│     → Updates your progress for the day                                     │
+│     → Contributes to consistency streak                                     │
+│                                                                             │
+│  📊 FRIDAY EVENING (1 hour)                                                 │
+│     ./daily_sop.py review                                                   │
+│     [Open weekly_review_template.md]                                        │
+│     [Fill out all 10 sections]                                              │
+│     [Save as reviews/YYYY-MM-DD.md]                                         │
+│                                                                             │
+│  🔥 ANYTIME (10 seconds)                                                    │
+│     ./daily_sop.py streak                                                   │
+│     → See your consistency streak                                           │
+│     → Get motivated to not break it                                         │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 5 NON-NEGOTIABLE RULES                                                      │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  1. 一次只做一件事，完成再开下一个                                           │
+│     → One thing at a time, no multitasking                                  │
+│                                                                             │
+│  2. 每天至少完成 1 个 Linear issue                                          │
+│     → Minimum 1/day, target 1-2/day                                         │
+│                                                                             │
+│  3. 不开新项目，直到 ClipMarts 有第一个付费用户                               │
+│     → No new projects until ClipMarts first paying user                     │
+│     → FOCUS. SHIP. WIN.                                                     │
+│                                                                             │
+│  4. 内容创作用 pipeline 工具，不手动重复                                     │
+│     → Automate content distribution                                         │
+│     → Use scheduling tools                                                  │
+│                                                                             │
+│  5. 每周五必须做 weekly review                                              │
+│     → Mandatory reflection                                                  │
+│     → 1 hour on Friday                                                      │
+│     → Non-negotiable                                                        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MOOD-DRIVEN TASK SELECTION                                                  │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  🚀 HIGH ENERGY (70% products, 30% content)                                │
+│     → Tackle ClipMarts GTM execution                                        │
+│     → Major feature development                                             │
+│     → Record multiple videos at once                                        │
+│     → Deep work on complex problems                                         │
+│                                                                             │
+│  💪 NORMAL ENERGY (60% products, 40% content)                               │
+│     → Follow the weekly schedule exactly                                    │
+│     → Steady progress on all fronts                                         │
+│     → Execute planned content                                               │
+│                                                                             │
+│  😴 LOW ENERGY (30% products, 70% content)                                  │
+│     → Community engagement (30 min)                                         │
+│     → Organize existing content (30 min)                                    │
+│     → Plan next week (30 min)                                               │
+│     → DO SOMETHING - never zero days                                        │
+│                                                                             │
+│  REMEMBER: Low-energy days with 30 min work > No work at all               │
+│            Build consistency, not intensity                                 │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ KEY METRICS TRACKING                                                        │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  📍 DAILY MINIMUM                                                           │
+│     ✅ 1 Linear issue completed                                             │
+│                                                                             │
+│  📍 WEEKLY TARGET                                                           │
+│     🎬 2 videos published                                                   │
+│     📦 Progress on Solo Unicorn                                             │
+│     💰 ClipMarts: tracking toward first paying user                         │
+│     👥 Community: active daily check-in                                     │
+│                                                                             │
+│  📍 MONTHLY GOAL                                                            │
+│     📈 Consistency: 5+ days/week with tasks                                 │
+│     🔥 Streak: maintaining momentum                                         │
+│     💪 Shipping: features shipped weekly                                     │
+│     📊 Insights: understand your energy patterns                            │
+│                                                                             │
+│  📍 NORTH STAR                                                              │
+│     🎯 ClipMarts: Get first paying user                                    │
+│        Everything flows through this metric                                 │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ FILE STRUCTURE                                                              │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  daily_sop/                          ← You are here                         │
+│  ├── daily_sop.py                    ← Main CLI script                      │
+│  ├── priorities.yaml                 ← Your config (edit if needed)         │
+│  ├── weekly_review_template.md       ← Copy for Friday review              │
+│  ├── example_review_2026-03-21.md    ← Reference example                   │
+│  ├── QUICKSTART.md                   ← 5-minute setup                       │
+│  ├── README.md                       ← Full documentation                   │
+│  ├── IMPLEMENTATION.md               ← Setup guide                          │
+│  ├── REFERENCE.txt                   ← This file                            │
+│  ├── requirements.txt                ← pip install -r                       │
+│  └── logs/                                                                  │
+│      └── completion.json             ← Auto-generated, your progress       │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ GETTING STARTED RIGHT NOW                                                   │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  ✅ Step 1: Install (1 minute)                                             │
+│     pip install -r requirements.txt                                         │
+│     chmod +x daily_sop.py                                                   │
+│                                                                             │
+│  ✅ Step 2: See today's plan (30 seconds)                                  │
+│     ./daily_sop.py plan                                                     │
+│                                                                             │
+│  ✅ Step 3: Do the work (2-4 hours)                                         │
+│     Pick first task → Work → Mark complete                                  │
+│                                                                             │
+│  ✅ Step 4: Mark complete (10 seconds)                                     │
+│     ./daily_sop.py done 0                                                   │
+│                                                                             │
+│  ✅ Step 5: Friday review (1 hour)                                         │
+│     ./daily_sop.py review                                                   │
+│     Fill out weekly_review_template.md                                      │
+│                                                                             │
+│  🎯 Result: Momentum builds, consistency becomes addictive                  │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING                                                             │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  ❓ "ModuleNotFoundError: No module named 'rich'"                          │
+│  ✅ pip install -r requirements.txt                                         │
+│                                                                             │
+│  ❓ "Task not found"                                                        │
+│  ✅ ./daily_sop.py plan  [See exact task names]                             │
+│     ./daily_sop.py done 0  [Use index instead]                              │
+│                                                                             │
+│  ❓ "No streak showing"                                                     │
+│  ✅ You haven't logged tasks yet. Run 'plan' → 'done' → 'streak'           │
+│                                                                             │
+│  ❓ "I want to reset everything"                                            │
+│  ✅ ./daily_sop.py init --clear  [WARNING: Deletes all logs]               │
+│                                                                             │
+│  ❓ "How do I customize this?"                                              │
+│  ✅ Edit priorities.yaml → Change YAML fields → Reload                      │
+│     See IMPLEMENTATION.md for examples                                      │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════════════
+
+PHILOSOPHY:
+  Consistency > Intensity
+  Shipping > Perfecting
+  Showing Up > Perfect Execution
+  Momentum > Mood
+
+Your biggest constraint is 2-4 hours/day, inconsistent, mood-dependent.
+This system WORKS WITHIN that constraint.
+
+Use it for 2 weeks. Then decide.
+
+你可以的。(You've got this.)
+
+═══════════════════════════════════════════════════════════════════════════════

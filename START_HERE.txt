@@ -1,0 +1,354 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║           DAILY SOP SYSTEM FOR JESSE QIN - START HERE                        ║
+║                                                                               ║
+║  A comprehensive productivity system for managing 2-4 hours/day of           ║
+║  inconsistent, mood-driven side-project work across multiple lines           ║
+║  (ClipMarts, Solo Unicorn, content creation)                                 ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+COMPLETE SYSTEM DELIVERED:
+  ✅ 11 files created
+  ✅ 116 KB total package  
+  ✅ Fully tested and working
+  ✅ Comprehensive documentation
+  ✅ Example review included
+  ✅ Ready to use immediately
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📋 WHAT YOU'RE GETTING:
+
+1. CORE SYSTEM (3 files)
+   • daily_sop.py - CLI application (5 commands)
+   • priorities.yaml - Your weekly schedule config
+   • logs/completion.json - Auto-generated progress tracker
+
+2. DOCUMENTATION (4 files)
+   • QUICKSTART.md - 5-minute getting started
+   • README.md - Complete 12 KB guide
+   • REFERENCE.txt - Quick reference card
+   • INDEX.md - File index and explanation
+
+3. TEMPLATES & EXAMPLES (2 files)
+   • weekly_review_template.md - Fill-in Friday review
+   • example_review_2026-03-21.md - Reference example
+
+4. SETUP (2 files)
+   • requirements.txt - Dependencies (pip install)
+   • IMPLEMENTATION.md - Detailed setup guide
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 GET STARTED IN 3 STEPS:
+
+Step 1: Install (1 minute)
+  pip install -r requirements.txt
+  chmod +x daily_sop.py
+
+Step 2: See Your Plan (30 seconds)
+  ./daily_sop.py plan
+
+Step 3: Do the Work (2-4 hours)
+  [Work on today's focus]
+  ./daily_sop.py done 0    [Mark complete]
+
+That's it. Repeat tomorrow.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📚 READING GUIDE:
+
+IF YOU HAVE 5 MINUTES:
+  → Read QUICKSTART.md
+  → Run ./daily_sop.py plan
+  → Start working
+
+IF YOU HAVE 30 MINUTES:
+  → Read QUICKSTART.md (5 min)
+  → Read REFERENCE.txt (5 min)
+  → Run ./daily_sop.py plan (30 sec)
+  → Skim README.md (15 min)
+
+IF YOU HAVE 1 HOUR:
+  → Read QUICKSTART.md (5 min)
+  → Read REFERENCE.txt (5 min)
+  → Read IMPLEMENTATION.md (10 min)
+  → Read README.md (20 min)
+  → Read example_review_2026-03-21.md (10 min)
+  → Run system, understand fully
+
+═══════════════════════════════════════════════════════════════════════════════
+
+💡 WHAT THIS SYSTEM DOES:
+
+REMOVES DECISION PARALYSIS
+  → Know what to work on each day (theme-based schedule)
+  → No "what should I do today?" confusion
+
+ADAPTS TO YOUR MOOD
+  → Different task options for high/normal/low energy days
+  → Low-energy days still count (consistency matters)
+
+BUILDS MOMENTUM
+  → Tracks consistency streaks (🔥 emojis are addictive)
+  → Weekly reviews show real progress
+
+ENABLES SHIPPING
+  → Focused on completion, not perfection
+  → 1 Linear issue/day minimum keeps momentum
+  → Weekly reviews lock in accountability
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📖 FILE GUIDE:
+
+QUICKSTART.md ← Read this first if in a hurry
+  • 5-minute setup
+  • Common commands
+  • Command output examples
+  • Quick troubleshooting
+
+REFERENCE.txt ← Print this and tape to your monitor
+  • Weekly schedule at a glance
+  • All 5 commands summarized
+  • Daily ritual overview
+  • Mood-based task selection
+  • Quick lookup during the week
+
+README.md ← Full system documentation
+  • Complete explanation of how it works
+  • All commands with detailed examples
+  • Philosophy and principles
+  • Integration with Linear, GitHub, etc.
+  • Troubleshooting section
+
+IMPLEMENTATION.md ← Detailed setup and first week
+  • Installation steps
+  • First week guidance (day by day)
+  • Customization guide
+  • Common mistakes to avoid
+  • Expected outcomes week-by-week
+
+INDEX.md ← File reference and structure
+  • What each file does
+  • File relationships
+  • Reading order
+  • When to edit what
+
+QUICKSTART.md ← Most important: actual command examples
+  • Copy-paste ready commands
+  • Real output examples
+  • Troubleshooting
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 THE 5 COMMANDS:
+
+1. plan     → See today's tasks and focus
+   ./daily_sop.py plan
+
+2. done     → Mark task complete
+   ./daily_sop.py done 0
+   ./daily_sop.py done --task "ClipMarts"
+
+3. review   → Weekly summary
+   ./daily_sop.py review
+
+4. streak   → Check consistency (🔥🔥🔥)
+   ./daily_sop.py streak
+
+5. init     → Initialize/reset
+   ./daily_sop.py init
+
+═══════════════════════════════════════════════════════════════════════════════
+
+📅 YOUR WEEKLY SCHEDULE:
+
+  MON → ClipMarts development          (2h)
+  TUE → Content script + community     (2h)
+  WED → Solo Unicorn Platform          (2h)
+  THU → Video record + publish         (2h)
+  FRI → Community + weekly review      (2h)
+  SAT → Overflow/experiments           (2-4h)
+  SUN → Light work + inspiration       (1-2h)
+
+No decisions needed. Theme for each day is set.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+🎯 YOUR CORE RULES:
+
+1. One thing at a time (no multitasking)
+2. 1 Linear issue per day minimum
+3. No new projects until ClipMarts has first paying user
+4. Automate content distribution, don't manually repeat
+5. Weekly Friday review is mandatory (1 hour)
+
+These aren't suggestions. They're your operating principles.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+✨ WHY THIS WORKS FOR YOU:
+
+PROBLEM: 2-4 hours/day, inconsistent, mood-driven
+SOLUTION: This system works WITHIN that constraint
+
+  • Day-of-week themes remove daily decision fatigue
+  • Mood adaptation keeps you working on bad days
+  • Streaks are psychologically addictive
+  • Weekly reviews lock in accountability
+  • Data from reviews help you optimize over time
+
+By week 2: You'll see momentum
+By week 3: You won't want to break the streak
+By month 1: You'll ship more than the entire past year
+
+═══════════════════════════════════════════════════════════════════════════════
+
+RIGHT NOW (Next 30 minutes):
+
+1. Install dependencies
+   pip install -r requirements.txt
+
+2. Make executable
+   chmod +x daily_sop.py
+
+3. See today's plan
+   ./daily_sop.py plan
+
+4. Read the output
+   → See today's theme
+   → See time blocks
+   → See your streak (0 to start)
+
+5. Pick first task
+   → Work on it (no distractions)
+   → Allocate full 2 hours if possible
+
+6. Mark complete
+   ./daily_sop.py done 0
+
+7. Repeat tomorrow morning
+
+═══════════════════════════════════════════════════════════════════════════════
+
+FRIDAY (1 hour):
+
+1. Run review
+   ./daily_sop.py review
+
+2. Copy template with date
+   cp weekly_review_template.md reviews/2026-03-23.md
+
+3. Open and fill out
+   [All 10 sections, honest reflection]
+
+4. Save
+
+5. Next Friday, look at patterns
+   [Energy levels, what worked, what blocked]
+
+═══════════════════════════════════════════════════════════════════════════════
+
+CUSTOMIZATION (Optional, after 2 weeks):
+
+Edit priorities.yaml if you want to:
+  • Change focus of a day
+  • Add/remove projects
+  • Adjust time blocks
+  • Update project status
+
+99% of changes go in YAML, not code.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+TROUBLESHOOTING:
+
+Q: "ModuleNotFoundError: No module named 'rich'"
+A: pip install -r requirements.txt
+
+Q: "Task not found"
+A: ./daily_sop.py plan  [see exact names]
+   ./daily_sop.py done 0  [use index instead]
+
+Q: "How do I customize this?"
+A: Edit priorities.yaml (see IMPLEMENTATION.md examples)
+
+Q: "I want to reset everything"
+A: ./daily_sop.py init --clear  (⚠️ DELETES ALL LOGS)
+
+Full troubleshooting in README.md
+
+═══════════════════════════════════════════════════════════════════════════════
+
+PHILOSOPHY:
+
+Consistency > Intensity
+Shipping > Perfecting
+Showing Up > Perfect Execution
+Momentum > Mood
+
+Your job isn't perfection. It's showing up.
+
+30 minutes of community work on a bad day > no work at all
+
+One small win per day compounds to massive progress.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+WHAT TO DO NEXT:
+
+1. Right now (30 sec):
+   Open QUICKSTART.md and skim it
+
+2. In 5 minutes:
+   pip install -r requirements.txt
+
+3. In 10 minutes:
+   ./daily_sop.py plan
+   [Look at your schedule]
+
+4. Next 2-4 hours:
+   Do today's work
+
+5. Tonight:
+   ./daily_sop.py done 0
+   ./daily_sop.py streak
+
+6. Tomorrow morning:
+   ./daily_sop.py plan
+   [Repeat]
+
+7. This Friday:
+   ./daily_sop.py review
+   [Fill weekly review]
+
+═══════════════════════════════════════════════════════════════════════════════
+
+YOU'VE GOT THIS.
+
+The system is:
+  ✅ Complete
+  ✅ Tested
+  ✅ Ready to use
+  ✅ Fully documented
+
+No excuses, no more planning paralysis.
+
+Go build momentum.
+
+你可以的。
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Questions? See:
+  • QUICKSTART.md - Quick answers
+  • REFERENCE.txt - Visual guide
+  • README.md - Full documentation
+  • IMPLEMENTATION.md - Detailed setup
+
+All files are in: /sessions/wizardly-intelligent-heisenberg/mnt/dev/tools/daily_sop/
+
+═══════════════════════════════════════════════════════════════════════════════

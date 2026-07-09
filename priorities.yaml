@@ -1,0 +1,202 @@
+# Jesse Qin's Daily SOP Configuration
+# Lines of work, priorities, and weekly schedule
+
+lines:
+  work:
+    name: "Kamiwaza (本职工作)"
+    note: "Handled during work hours, not tracked in this SOP"
+
+  products:
+    name: "产品开发"
+    weekly_hours: 8
+    current_focus: "ClipMarts GTM + Solo Unicorn Platform"
+    projects:
+      - name: "ClipMarts"
+        priority: P0
+        status: "MVP live, need GTM execution"
+        linear_project: "ClipMarts"
+        focus_areas:
+          - "User onboarding flow"
+          - "GTM strategy execution"
+          - "First paid user acquisition"
+          - "Product-market fit validation"
+
+      - name: "Solo Unicorn Platform"
+        priority: P1
+        status: "V1 in progress, npx packaging"
+        linear_project: "Solo Unicorn Platform"
+        focus_areas:
+          - "Core features stabilization"
+          - "NPM package distribution"
+          - "Community feedback integration"
+
+      - name: "Solo Unicorn Website"
+        priority: P1
+        status: "88% done, need to ship"
+        linear_project: "Solo Unicorn Website"
+        focus_areas:
+          - "Final design polish"
+          - "Content completion"
+          - "Launch preparation"
+
+  content:
+    name: "内容创作 & 社群"
+    weekly_hours: 4
+    projects:
+      - name: "口播视频"
+        frequency: "2x/week"
+        priority: P0
+        focus_areas:
+          - "Research + script writing"
+          - "Recording"
+          - "Editing"
+          - "Publishing across platforms"
+
+      - name: "社群运营"
+        frequency: "daily check-in"
+        priority: P1
+        focus_areas:
+          - "Respond to member questions"
+          - "Share daily insights"
+          - "Monitor community health"
+
+      - name: "Email Newsletter"
+        frequency: "1x/week"
+        priority: P2
+        focus_areas:
+          - "Content curation"
+          - "Writing + sending"
+          - "Engagement tracking"
+
+# Weekly schedule template - Structured theme-based days
+weekly_schedule:
+  monday:
+    theme: "产品开发日 - ClipMarts Sprint"
+    blocks:
+      - time: "2h"
+        focus: "ClipMarts development - priority feature or GTM task"
+        type: "deep_work"
+
+  tuesday:
+    theme: "内容创作日 - 口播脚本"
+    blocks:
+      - time: "1h"
+        focus: "Research topic + write script for this week's video"
+        type: "creation"
+      - time: "1h"
+        focus: "社群运营 - Respond to messages, share insights"
+        type: "engagement"
+
+  wednesday:
+    theme: "产品开发日 - Solo Unicorn"
+    blocks:
+      - time: "2h"
+        focus: "Solo Unicorn Platform/Website - feature dev or shipping tasks"
+        type: "deep_work"
+
+  thursday:
+    theme: "内容创作日 - 视频制作"
+    blocks:
+      - time: "1.5h"
+        focus: "Record + edit this week's video"
+        type: "production"
+      - time: "0.5h"
+        focus: "Publish + distribute video across channels"
+        type: "distribution"
+
+  friday:
+    theme: "社群 + 回顾"
+    blocks:
+      - time: "1h"
+        focus: "Community engagement + member success"
+        type: "engagement"
+      - time: "1h"
+        focus: "Weekly review + next week planning"
+        type: "review"
+
+  saturday:
+    theme: "灵活安排"
+    blocks:
+      - time: "2-4h"
+        focus: "Overflow work or experimental projects"
+        type: "flex"
+
+  sunday:
+    theme: "休息 + 灵感"
+    blocks:
+      - time: "1-2h"
+        focus: "Light content creation, ideation, inspiration gathering"
+        type: "light"
+
+# Operating rules - Non-negotiable
+rules:
+  - "一次只做一件事，完成再开下一个 (One thing at a time)"
+  - "每天至少完成 1 个 Linear issue (1 issue/day minimum)"
+  - "不开新项目，直到 ClipMarts 有第一个付费用户 (No new projects until ClipMarts has first paying user)"
+  - "内容创作用 pipeline 工具，不手动重复 (Use automation for content distribution)"
+  - "每周五必须做 weekly review (Weekly review is mandatory)"
+  - "如果情绪不好，做最简单的任务也好 (When unmotivated, do the smallest task)"
+
+# Mood-driven adjustments
+mood_framework:
+  high_energy:
+    description: "当你精力充沛时 (High energy)"
+    actions:
+      - "Tackle P0 items that require deep focus"
+      - "Record multiple videos at once"
+      - "Do major feature development"
+    time_allocation:
+      products: "70%"
+      content: "30%"
+
+  normal_energy:
+    description: "正常状态 (Normal energy)"
+    actions:
+      - "Follow the weekly schedule exactly"
+      - "Execute planned content"
+      - "Steady product progress"
+    time_allocation:
+      products: "60%"
+      content: "40%"
+
+  low_energy:
+    description: "当你没精力时 (Low energy - still do something)"
+    actions:
+      - "社群回复 (Respond to community)"
+      - "整理已有内容 (Organize existing content)"
+      - "计划下周工作 (Plan next week)"
+      - "参加 Linear 审视 (Review Linear issues)"
+    time_allocation:
+      products: "30%"
+      content: "70%"
+
+# Key metrics to track
+metrics:
+  - metric: "Linear issues completed"
+    frequency: "daily"
+    target: "1/day, 5/week"
+
+  - metric: "Videos published"
+    frequency: "weekly"
+    target: "2/week"
+
+  - metric: "ClipMarts revenue"
+    frequency: "weekly"
+    target: "First paying user -> $X ARR"
+
+  - metric: "Community engagement"
+    frequency: "daily"
+    target: "Active daily check-in, response rate >80%"
+
+  - metric: "Consistency days"
+    frequency: "weekly"
+    target: "5/7 days with tasks completed"
+
+# Context for decision making
+constraints:
+  max_daily_hours: 4
+  optimal_energy_time: "morning"
+  best_deep_work_day: "wednesday"
+  recurring_commitments:
+    - "Kamiwaza 9-5 (work hours)"
+    - "Solo Unicorn community moderation (30min daily)"
